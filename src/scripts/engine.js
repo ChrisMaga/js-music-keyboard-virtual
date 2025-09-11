@@ -5,10 +5,10 @@ const keysCheck = document.querySelector(".keys-check input");
 
 let mapedKeys = [];
 
-let audio = new Audio("src/tunes/a.wav");
+let audio = new Audio("src/tunes/dio/a.wav");
 
 const playTune = (key) => {
-  audio.src = `src/tunes/${key}.wav`;
+  audio.src = `src/tunes/dio/${key}.wav`;
   audio.play();
 
   const clickedKey = document.querySelector(`[data-key="${key}"]`);

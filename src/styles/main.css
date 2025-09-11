@@ -4,6 +4,7 @@ body {
   justify-content: center;
   min-height: 100vh;
   background-color: #e3f2fd;
+  flex-direction: column;
 }
 
 .container {
@@ -121,4 +122,26 @@ background: linear-gradient(to bottom #000, #434343);
 
 .piano-keys .key.hide span {
     display: none;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.btn-hp {
+  background-color: #581984;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-hp:hover {
+  background-color: #7a35ab;
 }
